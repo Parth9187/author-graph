@@ -2,26 +2,32 @@ import requests
 from bs4 import BeautifulSoup
 
 from generate_graph.build_nodes_edges import extract_nodes_edges
+from generate_graph.publications import parse_publications
 from generate_graph.utils import expand_graph
 
-def snowball_abstracts(author_url,
-                       url_addon="https://dl.acm.org"):
-      all_nodes = list()
-      all_edges = list()
 
-      author_publications = author_url + "/publications"
+def snowball_abstracts(author_url, url_addon="https://dl.acm.org", *, parser="lxml"):
+    """Fetch publications using lxml by default or parser="bs4" for the baseline."""
+    if parser not in ("lxml", "bs4"):
+        raise ValueError("parser must be 'lxml' or 'bs4'")
 
-      r = requests.get(author_publications)
-      soup = BeautifulSoup(r.text, 'html.parser')
+    response = requests.get(author_url + "/publications")
+    if parser == "bs4":
+        return parse_publications_bs4(response.text, url_addon)
+    return parse_publications(response.text, url_addon)
 
-      papers_list = soup.find_all("li", {"class": "search__item issue-item-container"})
 
-      for paper in papers_list:
-          nodes, edges = extract_nodes_edges(paper, url_addon, different_style=2)
-          all_nodes += nodes
-          all_edges += edges
-
-      return all_nodes, all_edges
+def parse_publications_bs4(html, url_addon="https://dl.acm.org"):
+    """Parse saved HTML with the original BeautifulSoup extraction logic."""
+    all_nodes = []
+    all_edges = []
+    soup = BeautifulSoup(html, "html.parser")
+    papers = soup.find_all("li", {"class": "search__item issue-item-container"})
+    for paper in papers:
+        nodes, edges = extract_nodes_edges(paper, url_addon, different_style=2)
+        all_nodes += nodes
+        all_edges += edges
+    return all_nodes, all_edges
 
 
 def snowball_cheap(author_url,
