@@ -1,0 +1,399 @@
+{
+  "environment": {
+    "hardware": {
+      "platform": "macOS-13.5-arm64-arm-64bit",
+      "machine": "arm64",
+      "processor": "arm",
+      "logical_cpus": 8,
+      "machdep.cpu.brand_string": "unavailable",
+      "hw.memsize": "unavailable",
+      "hw.physicalcpu": "unavailable"
+    },
+    "python": "3.12.1 | packaged by Anaconda, Inc. | (main, Jan 19 2024, 09:45:58) [Clang 14.0.6 ]",
+    "libxml2": [
+      2,
+      14,
+      6
+    ],
+    "packages": {
+      "networkx": "3.7",
+      "Pygments": "2.21.0",
+      "requests": "2.34.2",
+      "soupsieve": "4.1.6",
+      "iniconfig": "2.3.1",
+      "packaging": "26.4",
+      "idna": "3.22",
+      "pluggy": "1.7.0",
+      "pip": "23.2.1",
+      "certifi": "2026.11.20",
+      "charset-normalizer": "3.5.3",
+      "pytest": "9.2.0",
+      "urllib3": "2.8.1",
+      "typing_extensions": "4.16.0",
+      "beautifulsoup4": "4.15.0",
+      "lxml": "6.2.1"
+    }
+  },
+  "workload": {
+    "dataset_sha256": {
+      "chiwork_base.gml": "18a122c7b492716bd90eb6849fb4947850cda478c0d0b223d76de81d66d6a866",
+      "chiwork_snowball_abstracts.gml": "22cc1818f78255f864b6fd36e2d8443e9368c7398608106620c4b3b5b59d4874"
+    },
+    "pages": 82,
+    "listings": 669,
+    "html_sha256": "5ad58cf507d49d171667056d0a0d396e523cc7519d439dbfcd8c2bd0ff842c22",
+    "access": {
+      "CLOSED": 539,
+      "OPEN": 125,
+      "unknown": 5
+    },
+    "author_counts": {
+      "6": 95,
+      "3": 88,
+      "4": 130,
+      "10": 20,
+      "2": 53,
+      "5": 113,
+      "8": 45,
+      "9": 25,
+      "7": 56,
+      "25": 1,
+      "20": 3,
+      "11": 11,
+      "27": 1,
+      "29": 1,
+      "13": 3,
+      "16": 3,
+      "12": 13,
+      "14": 2,
+      "15": 3,
+      "17": 1,
+      "22": 1,
+      "23": 1
+    },
+    "abstract_characters": 162419,
+    "nodes": 2068,
+    "edges": 10482
+  },
+  "seed": 1729,
+  "iterations": 30,
+  "warmups": 3,
+  "scenarios": {
+    "Parse": {
+      "warmup_ns": [
+        {
+          "bs4": 370431750,
+          "lxml": 42499709
+        },
+        {
+          "lxml": 91637209,
+          "bs4": 389057125
+        },
+        {
+          "bs4": 390627834,
+          "lxml": 42268875
+        }
+      ],
+      "measured_ns": [
+        {
+          "lxml": 42318375,
+          "bs4": 370815375
+        },
+        {
+          "lxml": 42745625,
+          "bs4": 369616542
+        },
+        {
+          "bs4": 398398625,
+          "lxml": 45946334
+        },
+        {
+          "bs4": 371198375,
+          "lxml": 42389792
+        },
+        {
+          "lxml": 42231083,
+          "bs4": 394100208
+        },
+        {
+          "lxml": 42536750,
+          "bs4": 369256584
+        },
+        {
+          "lxml": 42465625,
+          "bs4": 368685083
+        },
+        {
+          "lxml": 43115125,
+          "bs4": 371142833
+        },
+        {
+          "bs4": 370743500,
+          "lxml": 46497250
+        },
+        {
+          "lxml": 43012666,
+          "bs4": 370731250
+        },
+        {
+          "lxml": 42242125,
+          "bs4": 376454792
+        },
+        {
+          "lxml": 42334291,
+          "bs4": 374278958
+        },
+        {
+          "lxml": 42509708,
+          "bs4": 367994875
+        },
+        {
+          "lxml": 42416584,
+          "bs4": 369892916
+        },
+        {
+          "bs4": 368892459,
+          "lxml": 42523583
+        },
+        {
+          "lxml": 42569750,
+          "bs4": 369979917
+        },
+        {
+          "bs4": 418386667,
+          "lxml": 43143042
+        },
+        {
+          "bs4": 370343792,
+          "lxml": 43121250
+        },
+        {
+          "lxml": 42688041,
+          "bs4": 382878584
+        },
+        {
+          "bs4": 368852375,
+          "lxml": 42787458
+        },
+        {
+          "bs4": 371426417,
+          "lxml": 42343042
+        },
+        {
+          "lxml": 42440458,
+          "bs4": 368851875
+        },
+        {
+          "lxml": 42147625,
+          "bs4": 370199542
+        },
+        {
+          "lxml": 42571375,
+          "bs4": 368648250
+        },
+        {
+          "bs4": 369434416,
+          "lxml": 42265375
+        },
+        {
+          "bs4": 369080583,
+          "lxml": 42929833
+        },
+        {
+          "lxml": 42477292,
+          "bs4": 370163542
+        },
+        {
+          "bs4": 372550500,
+          "lxml": 42383000
+        },
+        {
+          "lxml": 42775958,
+          "bs4": 368881500
+        },
+        {
+          "bs4": 369433750,
+          "lxml": 42470542
+        }
+      ],
+      "statistics": {
+        "bs4": {
+          "median_ms": 370.18154200000004,
+          "mean_ms": 374.0438028333333,
+          "sample_sd_ms": 10.97322617562479,
+          "pages_s": 221.51293540184128,
+          "listings_s": 1807.221387607705
+        },
+        "lxml": {
+          "median_ms": 42.5166455,
+          "mean_ms": 42.81329856666667,
+          "sample_sd_ms": 0.9692588280407226,
+          "pages_s": 1928.6563894134122,
+          "listings_s": 15735.013713628936
+        },
+        "speedup": 8.706743856356212,
+        "reduction_pct": 88.51465006323843
+      },
+      "order": "keys in each trial"
+    },
+    "Parse+graph": {
+      "warmup_ns": [
+        {
+          "lxml": 55845917,
+          "bs4": 393916750
+        },
+        {
+          "bs4": 391595833,
+          "lxml": 55675459
+        },
+        {
+          "lxml": 55945917,
+          "bs4": 394396750
+        }
+      ],
+      "measured_ns": [
+        {
+          "bs4": 393123833,
+          "lxml": 56096250
+        },
+        {
+          "lxml": 55908208,
+          "bs4": 394386750
+        },
+        {
+          "lxml": 57235833,
+          "bs4": 394336375
+        },
+        {
+          "bs4": 393743375,
+          "lxml": 55943209
+        },
+        {
+          "lxml": 55711792,
+          "bs4": 393480000
+        },
+        {
+          "bs4": 391970000,
+          "lxml": 56297667
+        },
+        {
+          "bs4": 392896917,
+          "lxml": 55606959
+        },
+        {
+          "lxml": 56331833,
+          "bs4": 393857125
+        },
+        {
+          "lxml": 56213125,
+          "bs4": 398145084
+        },
+        {
+          "lxml": 56132625,
+          "bs4": 396708084
+        },
+        {
+          "lxml": 56145958,
+          "bs4": 393402042
+        },
+        {
+          "bs4": 393000625,
+          "lxml": 55903500
+        },
+        {
+          "lxml": 56015750,
+          "bs4": 394580917
+        },
+        {
+          "bs4": 394782917,
+          "lxml": 57053667
+        },
+        {
+          "lxml": 55581125,
+          "bs4": 393217125
+        },
+        {
+          "bs4": 393321000,
+          "lxml": 55896917
+        },
+        {
+          "lxml": 56097542,
+          "bs4": 394608834
+        },
+        {
+          "lxml": 55909958,
+          "bs4": 392973458
+        },
+        {
+          "lxml": 55986875,
+          "bs4": 395102500
+        },
+        {
+          "bs4": 393881500,
+          "lxml": 55944292
+        },
+        {
+          "bs4": 393246500,
+          "lxml": 55614958
+        },
+        {
+          "bs4": 391597250,
+          "lxml": 56374292
+        },
+        {
+          "bs4": 392741834,
+          "lxml": 55930042
+        },
+        {
+          "bs4": 393251458,
+          "lxml": 56024708
+        },
+        {
+          "bs4": 394625500,
+          "lxml": 55842417
+        },
+        {
+          "lxml": 55677000,
+          "bs4": 392558500
+        },
+        {
+          "bs4": 504861750,
+          "lxml": 114518000
+        },
+        {
+          "lxml": 91848459,
+          "bs4": 471469083
+        },
+        {
+          "bs4": 451791292,
+          "lxml": 57043750
+        },
+        {
+          "bs4": 470439667,
+          "lxml": 62669000
+        }
+      ],
+      "statistics": {
+        "bs4": {
+          "median_ms": 393.80025,
+          "mean_ms": 404.6033765,
+          "sample_sd_ms": 28.85751146543291,
+          "pages_s": 208.22739447219752,
+          "listings_s": 1698.830815876831
+        },
+        "lxml": {
+          "median_ms": 56.020229,
+          "mean_ms": 59.45185703333333,
+          "sample_sd_ms": 12.319584005828553,
+          "pages_s": 1463.7569582230733,
+          "listings_s": 11942.11469574678
+        },
+        "speedup": 7.0296080010669,
+        "reduction_pct": 85.77445570438313
+      },
+      "order": "keys in each trial"
+    }
+  },
+  "methodology": "Offline benchmark of synthetic ACM listings. Run from the repository root.\n\nUnion observed edge endpoints by DOI across both simple graphs. Use the last\nrecord in GML traversal order (snowball overrides base), including its literal\nabstract unless absent or NoAbstract. Missing access gets no badge, which both\nparsers interpret as CLOSED, not evidence that the publication is paywalled.\nProceedings links aren't exposed by this listing format. Use sorted profile\nURLs as proxy byline order. Assign each DOI once to its first sorted base\nauthor (otherwise first observed author), in DOI order, up to 20 per page.\n\nSimple edges can overwrite earlier collaborations. Solo papers, full bylines,\noriginal order, repeated appearances and pagination cannot be recovered.\nRebuilding all pairs can restore or introduce edges absent from the GML.\nMarkup models the extraction fields only, omitting site chrome and scripts.\nThis measures warm offline throughput, not live ACM or full crawl latency.\n",
+  "comparison_basis": "median full corpus time"
+}
